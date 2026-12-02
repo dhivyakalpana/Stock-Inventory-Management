@@ -1,0 +1,117 @@
+
+/* Dark theme variables */
+:root[data-theme='dark'] {
+    color-scheme: dark;
+    --theme-bg: #0f172a;
+    --theme-card: #1e293b;
+    --theme-text: #f1f5f9;
+    --theme-muted: #94a3b8;
+    --theme-border: #334155;
+    --theme-input: #0f172a;
+}
+
+/* Main application */
+:root[data-theme='dark'] body {
+    background-color: var(--theme-bg);
+    color: var(--theme-text);
+}
+
+:root[data-theme='dark'] .main-content,
+:root[data-theme='dark'] .page-content {
+    background-color: var(--theme-bg);
+    color: var(--theme-text);
+}
+
+/* Header */
+:root[data-theme='dark'] .app-header {
+    background-color: var(--theme-card);
+    border-bottom: 1px solid var(--theme-border);
+}
+
+:root[data-theme='dark'] .header-search,
+:root[data-theme='dark'] .header-search input {
+    background-color: var(--theme-bg);
+    color: var(--theme-text);
+}
+
+/* Cards */
+:root[data-theme='dark'] .card,
+:root[data-theme='dark'] .stat-card,
+:root[data-theme='dark'] .product-stat-card,
+:root[data-theme='dark'] .settings-section {
+    background-color: var(--theme-card);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+}
+
+/* Tables */
+:root[data-theme='dark'] .data-table {
+    color: var(--theme-text);
+}
+
+:root[data-theme='dark'] .data-table th {
+    background-color: #263449;
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+}
+
+:root[data-theme='dark'] .data-table td {
+    background-color: var(--theme-card);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+}
+
+/* Forms */
+:root[data-theme='dark'] .form-control,
+:root[data-theme='dark'] .form-select,
+:root[data-theme='dark'] .search-input,
+:root[data-theme='dark'] .table-toolbar-search input {
+    background-color: var(--theme-input);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+}
+
+:root[data-theme='dark'] .form-control::placeholder,
+:root[data-theme='dark'] .search-input::placeholder {
+    color: var(--theme-muted);
+}
+
+/* Text */
+:root[data-theme='dark'] h1,
+:root[data-theme='dark'] h2,
+:root[data-theme='dark'] h3,
+:root[data-theme='dark'] h4,
+:root[data-theme='dark'] h5,
+:root[data-theme='dark'] h6,
+:root[data-theme='dark'] .breadcrumb-current {
+    color: var(--theme-text);
+}
+
+:root[data-theme='dark'] .text-muted {
+    color: var(--theme-muted) !important;
+}
+
+/* Dropdowns and modals */
+:root[data-theme='dark'] .user-profile-dropdown,
+:root[data-theme='dark'] .custom-modal {
+    background-color: var(--theme-card);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+}
+
+:root[data-theme='dark'] .user-profile-dropdown button {
+    color: var(--theme-text);
+}
+
+:root[data-theme='dark'] .custom-modal-header {
+    border-color: var(--theme-border);
+}
+
+/* Buttons */
+:root[data-theme='dark'] .notification-bell-button,
+:root[data-theme='dark'] .theme-toggle-button,
+:root[data-theme='dark'] .user-profile-button {
+    background-color: var(--theme-card);
+    color: var(--theme-text);
+    border-color: var(--theme-border);
+}

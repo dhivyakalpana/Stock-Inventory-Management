@@ -1,0 +1,14 @@
+
+.dashboard-summary {
+    width: 100%;
+}
+
+.dashboard-summary .stat-card {
+    height: 100%;
+}
+
+@media (max-width: 768px) {
+    .dashboard-summary {
+        margin-bottom: 12px;
+    }
+}

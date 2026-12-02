@@ -1,0 +1,27 @@
+
+.theme-toggle-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border: 1px solid #e8edf4;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #475569;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.theme-toggle-button:hover {
+    background: #f1f5f9;
+    color: #4169e1;
+}
+
+@media (max-width: 576px) {
+    .theme-toggle-button {
+        width: 38px;
+        height: 38px;
+    }
+}

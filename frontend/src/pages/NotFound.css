@@ -1,0 +1,85 @@
+
+.not-found-page {
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.not-found-content {
+    width: 100%;
+    max-width: 550px;
+    text-align: center;
+}
+
+.not-found-icon {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e58a25;
+    background: #fff4e5;
+    border-radius: 50%;
+}
+
+.not-found-content h1 {
+    margin: 0;
+    color: #172554;
+    font-size: 90px;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.not-found-content h2 {
+    margin: 12px 0;
+    color: #1e293b;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.not-found-content p {
+    margin: 0 auto 25px;
+    max-width: 420px;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.not-found-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.not-found-actions button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 17px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (max-width: 576px) {
+    .not-found-content h1 {
+        font-size: 68px;
+    }
+
+    .not-found-content h2 {
+        font-size: 21px;
+    }
+
+    .not-found-actions {
+        flex-direction: column;
+    }
+
+    .not-found-actions button {
+        justify-content: center;
+        width: 100%;
+    }
+}

@@ -1,0 +1,88 @@
+
+.report-summary-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 130px;
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #e8edf4;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.report-summary-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.07);
+}
+
+.report-summary-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.report-summary-title {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.report-summary-value {
+    margin: 0;
+    color: #1e293b;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.report-summary-description {
+    margin: 0;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.report-summary-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+}
+
+.report-summary-primary .report-summary-icon {
+    color: #4169e1;
+    background: #eef2ff;
+}
+
+.report-summary-success .report-summary-icon {
+    color: #16a34a;
+    background: #dcfce7;
+}
+
+.report-summary-warning .report-summary-icon {
+    color: #d97706;
+    background: #fef3c7;
+}
+
+.report-summary-danger .report-summary-icon {
+    color: #dc2626;
+    background: #fee2e2;
+}
+
+@media (max-width: 576px) {
+    .report-summary-card {
+        min-height: 110px;
+        padding: 16px;
+    }
+
+    .report-summary-value {
+        font-size: 22px;
+    }
+
+    .report-summary-icon {
+        width: 42px;
+        height: 42px;
+    }
+}

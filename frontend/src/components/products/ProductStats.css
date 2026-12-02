@@ -1,0 +1,82 @@
+
+.product-stat-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 125px;
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #e8edf4;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.07);
+}
+
+.product-stat-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.product-stat-title {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.product-stat-value {
+    margin: 0;
+    color: #1e293b;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.product-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+}
+
+.product-stat-primary .product-stat-icon {
+    color: #4169e1;
+    background: #eef2ff;
+}
+
+.product-stat-success .product-stat-icon {
+    color: #16a34a;
+    background: #dcfce7;
+}
+
+.product-stat-warning .product-stat-icon {
+    color: #d97706;
+    background: #fef3c7;
+}
+
+.product-stat-danger .product-stat-icon {
+    color: #dc2626;
+    background: #fee2e2;
+}
+
+@media (max-width: 576px) {
+    .product-stat-card {
+        min-height: 105px;
+        padding: 16px;
+    }
+
+    .product-stat-value {
+        font-size: 23px;
+    }
+
+    .product-stat-icon {
+        width: 42px;
+        height: 42px;
+    }
+}

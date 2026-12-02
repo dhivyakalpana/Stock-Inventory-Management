@@ -1,0 +1,105 @@
+
+.shortcuts-help {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    z-index: 1200;
+}
+
+.shortcuts-help-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border: none;
+    border-radius: 50%;
+    background: #4169e1;
+    color: #ffffff;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(65, 105, 225, 0.3);
+    transition: transform 0.2s ease;
+}
+
+.shortcuts-help-button:hover {
+    transform: translateY(-3px);
+}
+
+.shortcuts-help-panel {
+    position: absolute;
+    right: 0;
+    bottom: 58px;
+    width: 270px;
+    padding: 15px;
+    border: 1px solid #e8edf4;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.12);
+}
+
+.shortcuts-help-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.shortcuts-help-header h6 {
+    margin: 0;
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.shortcuts-help-header button {
+    display: flex;
+    border: none;
+    background: transparent;
+    color: #64748b;
+    cursor: pointer;
+}
+
+.shortcuts-help-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 0;
+    color: #475569;
+    font-size: 12px;
+}
+
+.shortcuts-help-row kbd {
+    padding: 4px 7px;
+    border: 1px solid #dce3ed;
+    border-radius: 5px;
+    background: #f8fafc;
+    color: #334155;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+:root[data-theme='dark'] .shortcuts-help-panel {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+:root[data-theme='dark'] .shortcuts-help-header h6,
+:root[data-theme='dark'] .shortcuts-help-row {
+    color: #f1f5f9;
+}
+
+:root[data-theme='dark'] .shortcuts-help-row kbd {
+    background: #0f172a;
+    border-color: #475569;
+    color: #f1f5f9;
+}
+
+@media (max-width: 576px) {
+    .shortcuts-help {
+        right: 15px;
+        bottom: 15px;
+    }
+}

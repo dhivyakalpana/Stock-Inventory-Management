@@ -1,0 +1,42 @@
+
+.breadcrumb-container {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-bottom: 20px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.breadcrumb-home,
+.breadcrumb-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #64748b;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.breadcrumb-home:hover,
+.breadcrumb-link:hover {
+    color: #4169e1;
+}
+
+.breadcrumb-separator {
+    color: #94a3b8;
+    flex-shrink: 0;
+}
+
+.breadcrumb-current {
+    color: #1e293b;
+    font-weight: 600;
+}
+
+@media (max-width: 576px) {
+    .breadcrumb-container {
+        gap: 6px;
+        font-size: 12px;
+    }
+}
